@@ -1,0 +1,1 @@
+CS 212 Chat History\n====================\nChat app: Hello, Ama! Welcome to the CS 212 Chat App.\nYou: Hello\nChat app: Hello! How can I help you?\nYou: Tell me a joke\nChat app: build programs learning programming takes practice\nYou: \nChat app: Please type a message.\nYou: quit\nChat app: Goodbye!\n
